@@ -37,6 +37,11 @@ Análisis:
 
 ![](https://github.com/salvarezmeneses/MachineLearning/blob/master/4.JPG)
 
+> Relación = !a mayor numero de habitaciones, mayor su valor¡
+> Al trazar una línea que represente esta tendencia, se tiene:
+
+
+
 * SVR, GPR
 * Neural Networks.
 
