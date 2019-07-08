@@ -30,6 +30,7 @@ heurística = Método para aumentar el conocimiento.
 **PARAMETROS**:
 * Los parametros son valores que resultan del entrenamiento.
 
+![](https://github.com/salvarezmeneses/MachineLearning/blob/master/1..JPG)
 
 **HYPERPARAMETROS** Valores para configurar el Modelo.
 Los hiperparámetros son valores que se seleccionan previo al modelo 
