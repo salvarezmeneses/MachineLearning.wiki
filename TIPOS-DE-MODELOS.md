@@ -35,6 +35,8 @@ Análisis:
 
 > Al continuar analizando parece que existe una relación directa entre el numero de habitaciones y el valor de la vivienda.
 
+![](https://github.com/salvarezmeneses/MachineLearning/blob/master/4.JPG)
+
 * SVR, GPR
 * Neural Networks.
 
