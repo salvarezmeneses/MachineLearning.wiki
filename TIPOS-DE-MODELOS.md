@@ -12,7 +12,28 @@
 
 ### Regression
 
-* Linear regression
+* Aplicaciones: 
+   > Duración de recorridos (transporte).
+   > Estimación de ventas.
+
+**Linear regression**: 
+
+*Modelo de regresion linear
+
+Ejemplo: 
+Encontrar la relación entre el precio medio de la vivienda y el numero de habitaciones.
+
+Análisis:
+* según los datos se tienen
+
+	
+| N° medio habitaciones  (x)  | valor medio de la vivienda (USD) (Y)|
+| -------------------------   | --------------------------      |
+| 6 hab                       | 20.000                          |
+| 8 hab                       | 35.000               |
+---------------------------------------------------
+
+
 * SVR, GPR
 * Neural Networks.
 
