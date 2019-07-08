@@ -2,8 +2,16 @@
 
 ## Supervised Learning
 
-* Classification
+* Classification:
+
+
+![](https://github.com/salvarezmeneses/MachineLearning/blob/master/2..JPG)
+
 * Regression
+
+![](https://github.com/salvarezmeneses/MachineLearning/blob/master/3..JPG)
+
+
 * Ranking
 
 ## Unsupervised Learning.
