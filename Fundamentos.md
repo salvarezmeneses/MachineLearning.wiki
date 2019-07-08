@@ -15,7 +15,7 @@ si se tienen datos en forma de tablas, se tiene
 * La salida puede ser un vector, una variable categórica o
 una variable numérica.
 
-**Variable categorica = **
+**Variable categorica=**
 
 La variable cualitativa (o variables categórica) es una variable 
 que pueden tomar como valores cualidades o categorías. 
