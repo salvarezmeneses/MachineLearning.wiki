@@ -2,6 +2,7 @@
 
 si se tienen datos en forma de tablas, se tiene 
 
+![](https://github.com/salvarezmeneses/MachineLearning/blob/master/data.JPG)
 * M: Muestras(Sample)    = Filas
 * X: variables(Features) = Columnas
 * Y: Etiqueta (Label)    = 1 columna independiente
