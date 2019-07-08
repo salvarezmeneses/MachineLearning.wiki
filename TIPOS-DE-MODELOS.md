@@ -33,7 +33,7 @@ Análisis:
 | 8 hab                       | 35.000               |
 | 7 hab                       | 28.000               |
 
-
+> Al continuar analizando parece que existe una relación directa entre el numero de habitaciones y el valor de la vivienda.
 
 * SVR, GPR
 * Neural Networks.
