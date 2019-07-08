@@ -27,9 +27,8 @@ heurística = Método para aumentar el conocimiento.
 
 ## PARAMETROS E HYPERPARAMETROS
 
-* HYPERPARAMETROS = 
-* Valores para configurar el Modelo.
-* Los hiperparámetros son valores que se seleccionan previo al modelo y cambian la forma de este.
+* HYPERPARAMETROS = Valores para configurar el Modelo.Los hiperparámetros son valores que se seleccionan previo al modelo 
+ y cambian la forma de este.
 
 Algunos ejemplos hiperparámetros:
 • Cantidad de capas en una red neuronal
