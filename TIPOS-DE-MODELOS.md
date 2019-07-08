@@ -16,7 +16,7 @@
 * SVR, GPR
 * Neural Networks.
 
-### CLUSTERING
+### Clsutering
 * K-means
 * Fuzzy C-means
 * Hierarchical
