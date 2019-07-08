@@ -43,7 +43,7 @@ Análisis:
 ![](https://github.com/salvarezmeneses/MachineLearning/blob/master/5.JPG)
 
 Se acaba de crear un MODELO, que va a permitir:
-* Predecir el valor de la vivienda, incluso para valores que no se encuentran en los datos.
+> Predecir el valor de la vivienda, incluso para valores que no se encuentran en los datos.
 
 * SVR, GPR
 * Neural Networks.
