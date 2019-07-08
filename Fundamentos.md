@@ -31,7 +31,7 @@ heurística = Método para aumentar el conocimiento.
  y cambian la forma de este.
 
 Algunos ejemplos hiperparámetros:
-• Cantidad de capas en una red neuronal
-• Cantidad de neuronas en una capa
-• Cantidad de árboles en un bosque aleatorio
-• Número de clústers en K-Means
+* Cantidad de capas en una red neuronal
+* Cantidad de neuronas en una capa
+* Cantidad de árboles en un bosque aleatorio
+* Número de clústers en K-Means.
