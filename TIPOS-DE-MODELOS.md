@@ -38,8 +38,9 @@ Análisis:
 ![](https://github.com/salvarezmeneses/MachineLearning/blob/master/4.JPG)
 
 > Relación = !a mayor numero de habitaciones, mayor su valor¡
-> Al trazar una línea que represente esta tendencia, se tiene:
+* Al trazar una línea que represente esta tendencia, se tiene:
 
+![](https://github.com/salvarezmeneses/MachineLearning/blob/master/5.JPG)
 
 
 * SVR, GPR
