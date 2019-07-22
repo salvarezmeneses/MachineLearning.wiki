@@ -1,0 +1,1 @@
+Un árbol de decisión para clasificación es el resultado de aplicar una secuencia de preguntas; en cada paso de la secuencia la pregunta depende de las respuestas dadas a las preguntas previas
